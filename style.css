@@ -1,0 +1,192 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Zalando+Sans+SemiExpanded:ital,wght@0,200..900;1,200..900&display=swap");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: black;
+  font-family: "Inter", sans-serif;
+}
+.container {
+  display: flex;
+}
+#logo {
+  height: 50px;
+  width: 50px;
+  padding: 2px 0 2px 0;
+  cursor: pointer;
+  position: relative;
+  left: 10%;
+}
+.nav-items {
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
+  margin: 6px 0 4px 0;
+  position: relative;
+  left: 10%;
+}
+#left-side {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 350px;
+  padding: 8px 12px;
+  border-right: 1px solid rgb(62, 65, 68);
+  position: sticky;
+}
+.icons {
+  color: rgb(231, 233, 234);
+  font-weight: 700;
+  font-size: 20px;
+  margin-right: 16px;
+}
+.icons img {
+  height: 26px;
+  width: 26px;
+  margin-right: 20px;
+}
+.post-button {
+  margin: 20px 0;
+}
+.post-button button {
+  width: 90%;
+  height: 40px;
+  padding: 32px 0 32px 0;
+  border: 1px solid #0000;
+  color: rgb(15, 20, 25);
+  font-size: 17px;
+  font-weight: 700;
+  background-color: #fff;
+  border-radius: 9999px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+#footer-button {
+  width: 90%;
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 9999px;
+  cursor: pointer;
+  background-color: #0000;
+  border: none;
+  margin-top: 70px;
+}
+.profile-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.material-symbols-outlined {
+  color: rgb(231, 233, 234);
+}
+h4 {
+  color: rgb(231, 233, 234);
+  font-size: 15px;
+}
+h6 {
+  color: rgb(113, 118, 123);
+  font-size: 15px;
+}
+.center {
+  width: 598px;
+  border-right: 1px solid rgb(62, 65, 68);
+}
+.header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 54px;
+  border-bottom: 1px solid rgb(62, 65, 68);
+}
+.whathappening {
+  display: flex;
+  flex-direction: column;
+}
+.form-section {
+  display: flex;
+}
+.form-section img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.everyone {
+  display: flex;
+  margin-left: 40px;
+  height: 48px;
+}
+.everyone p {
+  color: rgb(29, 155, 240);
+}
+.custom-colour {
+  color: rgb(29, 155, 240);
+}
+.tweet_composer {
+  display: flex;
+  border-bottom: 1px solid rgb(62, 65, 68);
+}
+
+.tweet_composer_icons img {
+  width: 24px;
+  height: 24px;
+}
+p {
+  color: rgb(231, 233, 234);
+}
+.show-posts {
+  border-bottom: 1px solid rgb(62, 65, 68);
+  height: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.show-posts p {
+  color: rgb(29, 155, 240);
+}
+.post {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid rgb(62, 65, 68);
+}
+.post-header {
+  display: flex;
+  justify-content: space-between;
+}
+.post-header-left {
+  display: flex;
+}
+.post-header img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.post-icons img {
+  height: 20px;
+  width: 20px;
+}
+.posted-image {
+  height: 516px;
+  width: 516px;
+  background-image: url(assets/poster1image.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 0 auto;
+  border: 1px solid rgb(62, 65, 68);
+  border-radius: 4px;
+}
+.tweet-actions {
+  display: flex;
+  margin: 12px 0 5px 40px;
+  justify-content: space-between;
+}
+.tweet-actions img {
+  width: 19px;
+  height: 19px;
+}
