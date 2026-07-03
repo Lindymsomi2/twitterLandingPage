@@ -6,148 +6,593 @@
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="responsive.css" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
       rel="stylesheet"
     />
     <title>Home / X</title>
   </head>
   <body>
     <section class="container">
+      <!-- Left nav column -->
       <nav id="left-side">
-        <div id="logo">
-          <img src="assets/logo.svg" alt="Twitter/ X logo" />
-        </div>
-        <div class="nav-items">
-          <span class="icons"
-            ><img src="assets/home.svg" alt="Home icon" /><span
-              >Home</span
-            ></span
-          >
-          <span class="icons"
-            ><img src="assets/explore.svg" alt="Explore Icon" />Explore</span
-          >
-          <span class="icons"
-            ><img src="assets/notifications.svg" alt="" />Notifications</span
-          >
-          <span class="icons"
-            ><img src="assets/follow.svg" alt="" />Follow</span
-          >
-          <span class="icons"><img src="assets/chat.svg" alt="" />Chat</span>
-          <span class="icons"><img src="assets/grok.svg" alt="" />Grok</span>
-          <span class="icons"
-            ><img src="assets/bookmarks.svg" alt="" />Bookmarks</span
-          >
-          <span class="icons"
-            ><img src="assets/creator_studio.svg" alt="" />Creator Studio</span
-          >
-          <span class="icons"
-            ><img src="assets/premium.svg" alt="" />Premium</span
-          >
-          <span class="icons"
-            ><img src="assets/profile.svg" alt="" />Profile</span
-          >
-          <span class="icons"><img src="assets/more.svg" alt="" />More</span>
-        </div>
-        <div class="post-button">
-          <button>Post</button>
+        <div class="nav-header">
+          <div id="logo">
+            <img src="assets/logo.svg" alt="X logo" />
+          </div>
+          <div class="nav-items">
+            <a href="#" class="nav-item active">
+              <img src="assets/home.svg" alt="Home" />
+              <span>Home</span>
+            </a>
+            <a href="#" class="nav-item">
+              <img src="assets/explore.svg" alt="Explore" />
+              <span>Explore</span>
+            </a>
+            <a href="#" class="nav-item">
+              <img src="assets/notifications.svg" alt="Notifications" />
+              <span>Notifications</span>
+            </a>
+            <a href="#" class="nav-item">
+              <img src="assets/follow.svg" alt="Follow" />
+              <span>Follow</span>
+            </a>
+            <a href="#" class="nav-item">
+              <img src="assets/chat.svg" alt="Chat" />
+              <span>Chat</span>
+            </a>
+            <a href="#" class="nav-item">
+              <img src="assets/grok.svg" alt="Grok" />
+              <span>Grok</span>
+            </a>
+            <a href="#" class="nav-item">
+              <img src="assets/bookmarks.svg" alt="Bookmarks" />
+              <span>Bookmarks</span>
+            </a>
+            <a href="#" class="nav-item">
+              <img src="assets/creator_studio.svg" alt="Creator Studio" />
+              <span>Creator Studio</span>
+            </a>
+            <a href="#" class="nav-item">
+              <img src="assets/premium.svg" alt="Premium" />
+              <span>Premium</span>
+            </a>
+            <a href="#" class="nav-item">
+              <img src="assets/profile.svg" alt="Profile" />
+              <span>Profile</span>
+            </a>
+            <a href="#" class="nav-item">
+              <img src="assets/more.svg" alt="More" />
+              <span>More</span>
+            </a>
+          </div>
+          <div class="post-button-container">
+            <button class="post-btn-large">Post</button>
+          </div>
         </div>
         <footer>
+          <!-- Logout Popover (added by AI)-->
+          <div id="profile-popover" class="profile-popover">
+            <div class="popover-item">Add an existing account</div>
+            <div class="popover-item logout-btn" id="popover-logout">
+              Log out @looneylnm
+            </div>
+          </div>
           <button id="footer-button">
             <img
               class="profile-icon"
               src="assets/default_profile.png"
-              alt="Default Icon Profile"
+              alt="Profile Picture"
             />
-
-            <div class="name">
+            <div class="profile-names">
               <h4>Lindy Msomi</h4>
               <h6>@looneylnm</h6>
             </div>
-            <span class="material-symbols-outlined"> more_horiz </span>
+            <span class="material-symbols-outlined profile-more">
+              more_horiz
+            </span>
           </button>
         </footer>
       </nav>
-      <!-- main strats here -->
+
+      <!-- CENTER FEED COLUMN -->
       <main class="center">
+        <!-- Sticky Header with Tabs -->
         <div class="header">
-          <h6>For you</h6>
-          <h6>Following</h6>
+          <!-- Mobile Top Header Bar -->
+          <div class="mobile-header-bar">
+            <img
+              src="assets/default_profile.png"
+              alt="Profile"
+              class="mobile-profile-icon"
+            />
+            <img src="assets/logo.svg" alt="X logo" class="mobile-logo-icon" />
+            <button class="mobile-subscribe-btn">Subscribe</button>
+          </div>
+          <div class="header-tabs-row">
+            <div class="header-tab active">
+              <span>For you</span>
+              <div class="active-indicator"></div>
+            </div>
+            <div class="header-tab">
+              <span>Following</span>
+            </div>
+            <div class="header-tab-plus">
+              <span class="material-symbols-outlined">add</span>
+            </div>
+          </div>
         </div>
+
+        <!-- Composer section -->
         <div class="whathappening">
-          <div class="form-section">
-            <img src="assets/default_profile.png" alt="Default Profile Icon" />
-            <form>
-              <input type="text" placeholder="What's happening?" />
-            </form>
+          <div class="composer-avatar">
+            <img src="assets/default_profile.png" alt="Profile Icon" />
           </div>
-          <div class="everyone">
-            <span class="material-symbols-outlined custom-colour"> globe </span>
-            <p>Everyone can reply</p>
-          </div>
-          <div class="tweet_composer">
-            <div class="tweet_composer_icons">
-              <img src="assets/image.svg" alt="Image Icon" />
-              <img src="assets/gif.svg" alt="" />
-              <img src="assets/grok.svg" alt="" />
-              <img src="assets/list.svg" alt="" />
-              <img src="assets/emoji.svg" alt="" />
-              <img src="assets/calendar.svg" alt="" />
-              <img src="assets/location.svg" alt="" />
-              <img src="assets/flag.svg" alt="" />
+          <div class="composer-container">
+            <div class="form-section">
+              <textarea placeholder="What's happening?" rows="1"></textarea>
             </div>
-            <button id="small-post-btn">Post</button>
+            <div class="everyone">
+              <span class="material-symbols-outlined globe-icon"> public </span>
+              <span class="everyone-text">Everyone can reply</span>
+            </div>
+            <div class="composer-divider"></div>
+            <div class="tweet_composer">
+              <div class="tweet_composer_icons">
+                <img src="assets/image.svg" alt="Image" />
+                <img src="assets/gif.svg" alt="GIF" />
+                <img class="tweet-color" src="assets/grok.svg" alt="Grok" />
+                <img src="assets/list.svg" alt="List" />
+                <img src="assets/emoji.svg" alt="Emoji" />
+                <img src="assets/calendar.svg" alt="Calendar" />
+                <img
+                  class="tweet_inactive"
+                  src="assets/location.svg"
+                  alt="Location"
+                />
+                <img src="assets/flag.svg" alt="Flag" />
+              </div>
+              <button id="small-post-btn">Post</button>
+            </div>
           </div>
         </div>
+
+        <!-- Posts updates counter -->
         <div class="show-posts">
-          <p>Show 1,299 posts</p>
+          <p>Show 1,475 posts</p>
         </div>
 
+        <!-- list of Posts -->
         <div class="posts-section">
+          <!-- Post 1: Echo -->
           <div class="post">
-            <div class="post-header">
-              <span class="post-header-left"
-                ><img src="assets/post-profile1.jpg" alt="Profile Image" />
-                <p>Echo</p>
-                <h6>@Broken_dreaszz·Jul 1</h6>
-              </span>
-              <span class="post-icons"
-                ><img src="assets/grok.svg" alt="" />
-                <span class="material-symbols-outlined">
-                  more_horiz
-                </span></span
-              >
+            <div class="post-avatar">
+              <img src="assets/post-profile1.jpg" alt="Echo Profile Image" />
             </div>
+            <div class="post-body-content">
+              <div class="post-header">
+                <div class="post-author-info">
+                  <span class="post-display-name">Echo</span>
+                  <span class="post-verified-badge">
+                    <svg
+                      viewBox="0 0 24 24"
+                      aria-label="Verified account"
+                      class="verified-icon"
+                    >
+                      <g>
+                        <path
+                          d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.99-3.818-3.99-.48 0-.94.1-1.348.27C14.825 2.515 13.512 1.5 12 1.5s-2.825 1.015-3.422 2.28c-.408-.17-.868-.27-1.348-.27-2.108 0-3.818 1.78-3.818 3.99 0 .495.084.965.238 1.4-1.273.65-2.148 2.02-2.148 3.6 0 1.58.875 2.95 2.148 3.6-.154.435-.238.905-.238 1.4 0 2.21 1.71 3.99 3.818 3.99.48 0 .94-.1 1.348-.27.597 1.265 1.91 2.28 3.422 2.28s2.825-1.015 3.422-2.28c.408.17.868.27 1.348.27 2.108 0 3.818-1.78 3.818-3.99 0-.495-.084-.965-.238-1.4 1.273-.65 2.148-2.02 2.148-3.6zm-12.72 3.32a.999.999 0 0 1-1.414 0l-3.32-3.32a.999.999 0 1 1 1.414-1.414l2.613 2.613 6.944-6.944a.999.999 0 1 1 1.414 1.414l-7.65 7.65z"
+                        ></path>
+                      </g>
+                    </svg>
+                  </span>
+                  <span class="post-username">@Broken_Dreamszz</span>
+                  <span class="post-dot">·</span>
+                  <span class="post-time">Jul 1</span>
+                </div>
+                <div class="post-more-options">
+                  <span class="material-symbols-outlined">more_horiz</span>
+                </div>
+              </div>
 
-            <div class="posted-image">
-              <!-- <img src="assets/poster1image.jpeg" alt="Posted Image" /> -->
+              <!-- Post 1 -->
+              <div class="posted-image-container">
+                <img
+                  src="assets/poster1image.jpeg"
+                  class="posted-image-img"
+                  alt="Posted Image"
+                />
+              </div>
+
+              <div class="tweet-actions">
+                <div class="action-item comment">
+                  <img src="assets/chat.svg" alt="Reply" />
+                  <span>18</span>
+                </div>
+                <div class="action-item repost">
+                  <img src="assets/repost.svg" alt="Repost" />
+                  <span>44</span>
+                </div>
+                <div class="action-item like">
+                  <img src="assets/like.svg" alt="Like" />
+                  <span>43</span>
+                </div>
+                <div class="action-item view">
+                  <img src="assets/graph.svg" alt="Views" />
+                  <span>3.4K</span>
+                </div>
+                <div class="action-item bookmark-share">
+                  <img src="assets/bookmarks.svg" alt="Bookmark" />
+                  <img src="assets/download.svg" alt="Share" />
+                </div>
+              </div>
             </div>
-            <div class="tweet-actions">
-              <img src="assets/chat.svg" alt="" />
-              <p>18</p>
-              <img src="assets/repost.svg" alt="" />
-              <p>44</p>
-              <img src="assets/like.svg" alt="" />
-              <p>43</p>
-              <img src="assets/graph.svg" alt="" />
-              <p>3.4k</p>
+          </div>
 
-              <div class="action-box2">
-                <img src="assets/bookmarks.svg" alt="" />
-                <img src="assets/download.svg" alt="" />
+          <!-- Post 2 -->
+          <div class="post">
+            <div class="post-avatar">
+              <img src="assets/netflix-profile.jpg" alt="Netflix Profile" />
+            </div>
+            <div class="post-body-content">
+              <div class="post-header">
+                <div class="post-author-info">
+                  <span class="post-display-name">Netflix</span>
+                  <span class="post-verified-badge gold">
+                    <svg
+                      viewBox="0 0 24 24"
+                      aria-label="Verified account"
+                      class="verified-icon gold-badge"
+                    >
+                      <g>
+                        <path
+                          d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.99-3.818-3.99-.48 0-.94.1-1.348.27C14.825 2.515 13.512 1.5 12 1.5s-2.825 1.015-3.422 2.28c-.408-.17-.868-.27-1.348-.27-2.108 0-3.818 1.78-3.818 3.99 0 .495.084.965.238 1.4-1.273.65-2.148 2.02-2.148 3.6 0 1.58.875 2.95 2.148 3.6-.154.435-.238.905-.238 1.4 0 2.21 1.71 3.99 3.818 3.99.48 0 .94-.1 1.348-.27.597 1.265 1.91 2.28 3.422 2.28s2.825-1.015 3.422-2.28c.408.17.868.27 1.348.27 2.108 0 3.818-1.78 3.818-3.99 0-.495-.084-.965-.238-1.4 1.273-.65 2.148-2.02 2.148-3.6zm-12.72 3.32a.999.999 0 0 1-1.414 0l-3.32-3.32a.999.999 0 1 1 1.414-1.414l2.613 2.613 6.944-6.944a.999.999 0 1 1 1.414 1.414l-7.65 7.65z"
+                        ></path>
+                      </g>
+                    </svg>
+                  </span>
+                  <span class="post-username">@netflix</span>
+                  <span class="post-dot">·</span>
+                  <span class="post-time">Jun 30</span>
+                </div>
+                <div class="post-more-options">
+                  <span class="material-symbols-outlined">more_horiz</span>
+                </div>
+              </div>
+              <p class="post-text-content">
+                It's Enola Holmes 3 is NOW PLAYING
+              </p>
+              <div class="posted-image-container">
+                <img
+                  src="assets/netflix-post-image.jpg"
+                  class="posted-image-img"
+                  alt="Enola Holmes 3"
+                />
+              </div>
+              <div class="tweet-actions">
+                <div class="action-item comment">
+                  <img src="assets/chat.svg" alt="Reply" />
+                  <span>340</span>
+                </div>
+                <div class="action-item repost">
+                  <img src="assets/repost.svg" alt="Repost" />
+                  <span>1.2K</span>
+                </div>
+                <div class="action-item like">
+                  <img src="assets/like.svg" alt="Like" />
+                  <span>8.7K</span>
+                </div>
+                <div class="action-item view">
+                  <img src="assets/graph.svg" alt="Views" />
+                  <span>1.2M</span>
+                </div>
+                <div class="action-item bookmark-share">
+                  <img src="assets/bookmarks.svg" alt="Bookmark" />
+                  <img src="assets/download.svg" alt="Share" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Post 3 -->
+          <div class="post">
+            <div class="post-avatar">
+              <img src="assets/vanmiz-profilepic.jpg" alt="Vanmiz Profile" />
+            </div>
+            <div class="post-body-content">
+              <div class="post-header">
+                <div class="post-author-info">
+                  <span class="post-display-name">Vanmiz</span>
+                  <span class="post-verified-badge">
+                    <svg
+                      viewBox="0 0 24 24"
+                      aria-label="Verified account"
+                      class="verified-icon gold-badge"
+                    >
+                      <g>
+                        <path
+                          d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.99-3.818-3.99-.48 0-.94.1-1.348.27C14.825 2.515 13.512 1.5 12 1.5s-2.825 1.015-3.422 2.28c-.408-.17-.868-.27-1.348-.27-2.108 0-3.818 1.78-3.818 3.99 0 .495.084.965.238 1.4-1.273.65-2.148 2.02-2.148 3.6 0 1.58.875 2.95 2.148 3.6-.154.435-.238.905-.238 1.4 0 2.21 1.71 3.99 3.818 3.99.48 0 .94-.1 1.348-.27.597 1.265 1.91 2.28 3.422 2.28s2.825-1.015 3.422-2.28c.408.17.868.27 1.348.27 2.108 0 3.818-1.78 3.818-3.99 0-.495-.084-.965-.238-1.4 1.273-.65 2.148-2.02 2.148-3.6zm-12.72 3.32a.999.999 0 0 1-1.414 0l-3.32-3.32a.999.999 0 1 1 1.414-1.414l2.613 2.613 6.944-6.944a.999.999 0 1 1 1.414 1.414l-7.65 7.65z"
+                        ></path>
+                      </g>
+                    </svg>
+                  </span>
+                  <span class="post-username">@vvanmiz</span>
+                  <span class="post-dot">·</span>
+                  <span class="post-time">23h</span>
+                </div>
+                <div class="post-more-options">
+                  <span class="material-symbols-outlined">more_horiz</span>
+                </div>
+              </div>
+              <p class="post-text-content">
+                I can't believe that they're actually married 😳
+              </p>
+              <div class="posted-image-container two-image-container">
+                <img
+                  src="assets/Vanmiz-post1.jpeg"
+                  class="posted-image-img"
+                  alt="Married Couple"
+                />
+                <img
+                  src="assets/Vanmiz-post2.jpeg"
+                  class="posted-image-img"
+                  alt="Married Couple"
+                />
+              </div>
+              <div class="tweet-actions">
+                <div class="action-item comment">
+                  <img src="assets/chat.svg" alt="Reply" />
+                  <span>719</span>
+                </div>
+                <div class="action-item repost">
+                  <img src="assets/repost.svg" alt="Repost" />
+                  <span>804</span>
+                </div>
+                <div class="action-item like">
+                  <img src="assets/like.svg" alt="Like" />
+                  <span>31K</span>
+                </div>
+                <div class="action-item view">
+                  <img src="assets/graph.svg" alt="Views" />
+                  <span>6.1M</span>
+                </div>
+                <div class="action-item bookmark-share">
+                  <img src="assets/bookmarks.svg" alt="Bookmark" />
+                  <img src="assets/download.svg" alt="Share" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Post 4 -->
+          <div class="post">
+            <div class="post-avatar">
+              <img
+                src="assets/stevemiles-profile.jpg"
+                alt="StevenMiles Profile"
+              />
+            </div>
+            <div class="post-body-content">
+              <div class="post-header">
+                <div class="post-author-info">
+                  <span class="post-display-name">Stevenmiles</span>
+                  <span class="post-verified-badge">
+                    <svg
+                      viewBox="0 0 24 24"
+                      aria-label="Verified account"
+                      class="verified-icon gold-badge"
+                    >
+                      <g>
+                        <path
+                          d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.99-3.818-3.99-.48 0-.94.1-1.348.27C14.825 2.515 13.512 1.5 12 1.5s-2.825 1.015-3.422 2.28c-.408-.17-.868-.27-1.348-.27-2.108 0-3.818 1.78-3.818 3.99 0 .495.084.965.238 1.4-1.273.65-2.148 2.02-2.148 3.6 0 1.58.875 2.95 2.148 3.6-.154.435-.238.905-.238 1.4 0 2.21 1.71 3.99 3.818 3.99.48 0 .94-.1 1.348-.27.597 1.265 1.91 2.28 3.422 2.28s2.825-1.015 3.422-2.28c.408.17.868.27 1.348.27 2.108 0 3.818-1.78 3.818-3.99 0-.495-.084-.965-.238-1.4 1.273-.65 2.148-2.02 2.148-3.6zm-12.72 3.32a.999.999 0 0 1-1.414 0l-3.32-3.32a.999.999 0 1 1 1.414-1.414l2.613 2.613 6.944-6.944a.999.999 0 1 1 1.414 1.414l-7.65 7.65z"
+                        ></path>
+                      </g>
+                    </svg>
+                  </span>
+                  <span class="post-username">@iam_stevenmiles</span>
+                  <span class="post-dot">·</span>
+                  <span class="post-time">23h</span>
+                </div>
+                <div class="post-more-options">
+                  <span class="material-symbols-outlined">more_horiz</span>
+                </div>
+              </div>
+              <p class="post-text-content">
+                🚨Ballon D'Or Power Ranking(Top 9)<br />
+
+                10. Declan Rice🏴󠁧󠁢󠁥󠁮󠁧󠁿<br />
+                9. Cristiano Ronaldo🇵🇹 <br />
+                8. Kylian Mbappe🇫🇷 <br />
+                7. Vinicius Junior🇧🇷<br />
+                6. Ousmane Dembélé🇫🇷<br />
+                5. Erling Haaland🇳🇴<br />
+                4. Lionel Messi🇦🇷....Love<br />
+              </p>
+              <div class="posted-image-container">
+                <img
+                  src="assets/stevenmiles-post.jpeg"
+                  class="posted-image-img"
+                  alt="Lamine Yamal Image"
+                />
+              </div>
+              <div class="tweet-actions">
+                <div class="action-item comment">
+                  <img src="assets/chat.svg" alt="Reply" />
+                  <span>151</span>
+                </div>
+                <div class="action-item repost">
+                  <img src="assets/repost.svg" alt="Repost" />
+                  <span>126</span>
+                </div>
+                <div class="action-item like">
+                  <img src="assets/like.svg" alt="Like" />
+                  <span>1.6K</span>
+                </div>
+                <div class="action-item view">
+                  <img src="assets/graph.svg" alt="Views" />
+                  <span>1.6M</span>
+                </div>
+                <div class="action-item bookmark-share">
+                  <img src="assets/bookmarks.svg" alt="Bookmark" />
+                  <img src="assets/download.svg" alt="Share" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Post 5 -->
+          <div class="post">
+            <div class="post-avatar">
+              <img src="assets/whizz-profile.jpg" alt="Whizz Profile" />
+            </div>
+            <div class="post-body-content">
+              <div class="post-header">
+                <div class="post-author-info">
+                  <span class="post-display-name">Whizz</span>
+                  <span class="post-verified-badge">
+                    <svg
+                      viewBox="0 0 24 24"
+                      aria-label="Verified account"
+                      class="verified-icon gold-badge"
+                    >
+                      <g>
+                        <path
+                          d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.99-3.818-3.99-.48 0-.94.1-1.348.27C14.825 2.515 13.512 1.5 12 1.5s-2.825 1.015-3.422 2.28c-.408-.17-.868-.27-1.348-.27-2.108 0-3.818 1.78-3.818 3.99 0 .495.084.965.238 1.4-1.273.65-2.148 2.02-2.148 3.6 0 1.58.875 2.95 2.148 3.6-.154.435-.238.905-.238 1.4 0 2.21 1.71 3.99 3.818 3.99.48 0 .94-.1 1.348-.27.597 1.265 1.91 2.28 3.422 2.28s2.825-1.015 3.422-2.28c.408.17.868.27 1.348.27 2.108 0 3.818-1.78 3.818-3.99 0-.495-.084-.965-.238-1.4 1.273-.65 2.148-2.02 2.148-3.6zm-12.72 3.32a.999.999 0 0 1-1.414 0l-3.32-3.32a.999.999 0 1 1 1.414-1.414l2.613 2.613 6.944-6.944a.999.999 0 1 1 1.414 1.414l-7.65 7.65z"
+                        ></path>
+                      </g>
+                    </svg>
+                  </span>
+                  <span class="post-username">@_CFCWhizz</span>
+                  <span class="post-dot">·</span>
+                  <span class="post-time">17h</span>
+                </div>
+                <div class="post-more-options">
+                  <span class="material-symbols-outlined">more_horiz</span>
+                </div>
+              </div>
+              <p class="post-text-content">
+                "Lamine Yamal is the best teenager footbal has ever seen"
+              </p>
+              <div class="posted-image-container">
+                <img
+                  src="assets/whizz-post.jpeg"
+                  class="posted-image-img"
+                  alt="Ronaldo nazario vs lamine Yamal Picture"
+                />
+              </div>
+              <div class="tweet-actions">
+                <div class="action-item comment">
+                  <img src="assets/chat.svg" alt="Reply" />
+                  <span>319</span>
+                </div>
+                <div class="action-item repost">
+                  <img src="assets/repost.svg" alt="Repost" />
+                  <span>932</span>
+                </div>
+                <div class="action-item like">
+                  <img src="assets/like.svg" alt="Like" />
+                  <span>18K</span>
+                </div>
+                <div class="action-item view">
+                  <img src="assets/graph.svg" alt="Views" />
+                  <span>1.7M</span>
+                </div>
+                <div class="action-item bookmark-share">
+                  <img src="assets/bookmarks.svg" alt="Bookmark" />
+                  <img src="assets/download.svg" alt="Share" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Post 6 -->
+          <div class="post">
+            <div class="post-avatar">
+              <img
+                src="assets/chrisExcel-profile.jpg"
+                alt="ChrisExcel Profile"
+              />
+            </div>
+            <div class="post-body-content">
+              <div class="post-header">
+                <div class="post-author-info">
+                  <span class="post-display-name">ChrisExcel</span>
+                  <span class="post-verified-badge">
+                    <svg
+                      viewBox="0 0 24 24"
+                      aria-label="Verified account"
+                      class="verified-icon gold-badge"
+                    >
+                      <g>
+                        <path
+                          d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.99-3.818-3.99-.48 0-.94.1-1.348.27C14.825 2.515 13.512 1.5 12 1.5s-2.825 1.015-3.422 2.28c-.408-.17-.868-.27-1.348-.27-2.108 0-3.818 1.78-3.818 3.99 0 .495.084.965.238 1.4-1.273.65-2.148 2.02-2.148 3.6 0 1.58.875 2.95 2.148 3.6-.154.435-.238.905-.238 1.4 0 2.21 1.71 3.99 3.818 3.99.48 0 .94-.1 1.348-.27.597 1.265 1.91 2.28 3.422 2.28s2.825-1.015 3.422-2.28c.408.17.868.27 1.348.27 2.108 0 3.818-1.78 3.818-3.99 0-.495-.084-.965-.238-1.4 1.273-.65 2.148-2.02 2.148-3.6zm-12.72 3.32a.999.999 0 0 1-1.414 0l-3.32-3.32a.999.999 0 1 1 1.414-1.414l2.613 2.613 6.944-6.944a.999.999 0 1 1 1.414 1.414l-7.65 7.65z"
+                        ></path>
+                      </g>
+                    </svg>
+                  </span>
+                  <span class="post-username">@ChrisExcel102</span>
+                  <span class="post-dot">·</span>
+                  <span class="post-time">19h</span>
+                </div>
+                <div class="post-more-options">
+                  <span class="material-symbols-outlined">more_horiz</span>
+                </div>
+              </div>
+              <p class="post-text-content">
+                Thuso Mbedu is changing our brother <br />
+                <br />
+                He has started wearing like Skkr Sskr...😭😭
+              </p>
+              <div class="posted-image-container two-image-container">
+                <img
+                  src="assets/chrisexcel-post1.jpeg"
+                  class="posted-image-img"
+                  alt="chrisexcel post"
+                />
+                <img
+                  src="assets/chrisexcel-post2.jpeg"
+                  class="posted-image-img"
+                  alt="chrisexcel post"
+                />
+              </div>
+              <div class="tweet-actions">
+                <div class="action-item comment">
+                  <img src="assets/chat.svg" alt="Reply" />
+                  <span>243</span>
+                </div>
+                <div class="action-item repost">
+                  <img src="assets/repost.svg" alt="Repost" />
+                  <span>500</span>
+                </div>
+                <div class="action-item like">
+                  <img src="assets/like.svg" alt="Like" />
+                  <span>7.4K</span>
+                </div>
+                <div class="action-item view">
+                  <img src="assets/graph.svg" alt="Views" />
+                  <span>493K</span>
+                </div>
+                <div class="action-item bookmark-share">
+                  <img src="assets/bookmarks.svg" alt="Bookmark" />
+                  <img src="assets/download.svg" alt="Share" />
+                </div>
               </div>
             </div>
           </div>
         </div>
       </main>
-      <!-- right section starts here -->
+
+      <!-- RIGHT SIDEBAR COLUMN -->
       <div class="right-side">
-        <div class="search">
-          <form>
-            <span class="material-symbols-outlined"> search </span>
+        <!-- Sticky Search Box -->
+        <div class="search-container">
+          <div class="search-box">
+            <span class="material-symbols-outlined search-icon"> search </span>
             <input type="text" placeholder="Search" />
-          </form>
+          </div>
         </div>
-        <div class="subscribe">
+
+        <!-- Block 1: Subscribe to Premium -->
+        <div class="sidebar-block subscribe-card">
           <h2>Subscribe to Premium</h2>
           <p>
             Get rid of ads, see your analytics, boost your replies and unlock
@@ -156,123 +601,206 @@
           <button id="subscribe-btn">Subscribe</button>
         </div>
 
-        <div class="news">
-          <div class="news-topics">
-            <h3>Santi Cazorla retires from professional football at age 41</h3>
-            <span class="news-details"
-              ><img src="#" alt="" />
-              <h6>10 hours ago · Sports · 8,020 posts</h6></span
-            >
+        <!-- Block 2: Today's News -->
+        <div class="sidebar-block news-card">
+          <div class="sidebar-block-header">
+            <h2>Today's News</h2>
+            <span class="material-symbols-outlined block-close"> close </span>
           </div>
 
-          <div class="news-topics">
-            <h3>Kenzo Ogle to Host Kids Marquee at Durban July</h3>
-            <span class="news-details"
-              ><img src="#" alt="" />
-              <h6>10 hours ago · Other · 1,131 posts</h6></span
-            >
+          <div class="news-item">
+            <div class="news-text">
+              <h3>
+                Santi Cazorla retires from professional football at age 41
+              </h3>
+              <p class="news-subtitle">10 hours ago · Sports · 8,020 posts</p>
+            </div>
+            <div class="news-profile-pics">
+              <img
+                src="assets/default_profile.png"
+                alt="Profile Icon"
+                class="overlap-pic"
+              />
+            </div>
           </div>
 
-          <div class="news-topics">
-            <h3>
-              Zimbabwe Police Assult Deportees Returning from South Africa
-            </h3>
-            <span class="news-details"
-              ><img src="#" alt="" />
-              <h6>14 hours ago · News · 1,200 posts</h6></span
-            >
+          <div class="news-item">
+            <div class="news-text">
+              <h3>Kenzo Ogle to Host Kids Marquee at Durban July</h3>
+              <p class="news-subtitle">10 hours ago · Other · 1,131 posts</p>
+            </div>
+            <div class="news-profile-pics">
+              <img
+                src="assets/default_profile.png"
+                alt="Profile Icon"
+                class="overlap-pic"
+              />
+            </div>
+          </div>
+
+          <div class="news-item">
+            <div class="news-text">
+              <h3>
+                Zimbabwe Police Assault Deportees Returning from South Africa
+              </h3>
+              <p class="news-subtitle">14 hours ago · News · 1,200 posts</p>
+            </div>
+            <div class="news-profile-pics">
+              <img
+                src="assets/default_profile.png"
+                alt="Profile Icon"
+                class="overlap-pic"
+              />
+            </div>
           </div>
         </div>
 
-        <div class="south-africa-trending">
+        <!-- Block 3: What's happening (South Africa Trending) -->
+        <div class="sidebar-block trending-card">
           <h2>What's happening</h2>
-          <div class="trend">
-            <div class="trending-topic">
-              <h6>Trending in South Africa</h6>
-              <h3>#KwaBaba</h3>
+
+          <div class="trend-item">
+            <div class="trend-text">
+              <span class="trend-subtitle">Love Island UK · Trending</span>
+              <h3>Simba</h3>
             </div>
-            <div class="more-trend">
-              <span class="material-symbols-outlined"> more_horiz </span>
-            </div>
+            <span class="material-symbols-outlined trend-more">
+              more_horiz
+            </span>
           </div>
-          <div class="trend">
-            <div class="trending-topic">
-              <h6>Trending in South Africa</h6>
+
+          <div class="trend-item">
+            <div class="trend-text">
+              <span class="trend-subtitle">Trending in South Africa</span>
               <h3>Apology</h3>
             </div>
-            <div class="more-trend">
-              <span class="material-symbols-outlined"> more_horiz </span>
-            </div>
+            <span class="material-symbols-outlined trend-more">
+              more_horiz
+            </span>
           </div>
 
-          <div class="trend">
-            <div class="trending-topic">
-              <h6>Trending in South Africa</h6>
-              <h3>March and March</h3>
-            </div>
-            <div class="more-trend">
-              <span class="material-symbols-outlined"> more_horiz </span>
-            </div>
-          </div>
-
-          <div class="trend">
-            <div class="trending-topic">
-              <h6>Trending in South Africa</h6>
+          <div class="trend-item">
+            <div class="trend-text">
+              <span class="trend-subtitle">Trending in South Africa</span>
               <h3>Shalulile</h3>
             </div>
-            <div class="more-trend">
-              <span class="material-symbols-outlined"> more_horiz </span>
-            </div>
+            <span class="material-symbols-outlined trend-more">
+              more_horiz
+            </span>
           </div>
 
-          <p>Show more</p>
+          <div class="trend-item">
+            <div class="trend-text">
+              <span class="trend-subtitle">Sports · Trending</span>
+              <h3>Spurs</h3>
+            </div>
+            <span class="material-symbols-outlined trend-more">
+              more_horiz
+            </span>
+          </div>
+
+          <a href="#" class="show-more-link">Show more</a>
         </div>
 
-        <div class="follow">
+        <!-- Block 4: Who to follow -->
+        <div class="sidebar-block follow-card">
           <h2>Who to follow</h2>
-          <div class="follow-suggestion">
-            <div class="follow-profile"><img src="#" alt="" /></div>
-            <div class="follow-account">
+
+          <div class="follow-item">
+            <img
+              src="assets/netflix-profile.jpg"
+              alt="Netflix"
+              class="follow-avatar"
+            />
+            <div class="follow-details">
+              <h3>Netflix</h3>
+              <h6>@netflix</h6>
+            </div>
+            <button class="follow-btn">Follow</button>
+          </div>
+
+          <div class="follow-item">
+            <img
+              src="assets/post-profile1.jpg"
+              alt="Echo"
+              class="follow-avatar"
+            />
+            <div class="follow-details">
+              <h3>Echo</h3>
+              <h6>@Broken_Dreamszz</h6>
+            </div>
+            <button class="follow-btn">Follow</button>
+          </div>
+
+          <div class="follow-item">
+            <img
+              src="assets/starwars-profile.jpg"
+              alt="Star Wars"
+              class="follow-avatar"
+            />
+            <div class="follow-details">
               <h3>Star Wars</h3>
               <h6>@starwars</h6>
             </div>
-            <div class="follow-button">
-              <button>Follow</button>
-            </div>
+            <button class="follow-btn">Follow</button>
           </div>
 
-          <div class="follow-suggestion">
-            <div class="follow-profile"><img src="#" alt="" /></div>
-            <div class="follow-account">
-              <h3>Star Wars</h3>
-              <h6>@starwars</h6>
-            </div>
-            <div class="follow-button">
-              <button>Follow</button>
-            </div>
-          </div>
-
-          <div class="follow-suggestion">
-            <div class="follow-profile"><img src="#" alt="" /></div>
-            <div class="follow-account">
-              <h3>Star Wars</h3>
-              <h6>@starwars</h6>
-            </div>
-            <div class="follow-button">
-              <button>Follow</button>
-            </div>
-          </div>
-
-          <p>Show more</p>
+          <a href="#" class="show-more-link">Show more</a>
         </div>
 
-        <footer>
-          <p>
-            Terms · Privacy · Cookies · Accessibility · Ads Info · More... ©
-            2026 X Corp.
-          </p>
+        <!-- Sidebar footer -->
+        <footer class="sidebar-footer">
+          <span class="sidebar-footer-spacing">Terms ·</span>
+
+          <span class="sidebar-footer-spacing">Privacy ·</span>
+
+          <span class="sidebar-footer-spacing">Cookies ·</span>
+
+          <span class="sidebar-footer-spacing">Accessibility ·</span>
+
+          <span class="sidebar-footer-spacing">Ads info ·</span>
+
+          <span class="sidebar-footer-spacing">More...</span>
+          <span class="sidebar-footer-spacing">© 2026 X Corp.</span>
         </footer>
       </div>
     </section>
+
+    <!-- Image Lightbox Modal/Modal Pop Up -->
+    <div id="lightbox-modal" class="lightbox-modal">
+      <span class="lightbox-close">&times;</span>
+      <div class="lightbox-content-wrapper">
+        <img
+          class="lightbox-content"
+          id="lightbox-img"
+          src=""
+          alt="Enlarged Post Image"
+        />
+      </div>
+    </div>
+
+    <!-- Mobile Bottom Navigation (Hidden on Desktop) -->
+    <div class="mobile-bottom-nav">
+      <a href="#" class="mobile-nav-item active">
+        <img src="assets/home.svg" alt="Home" />
+      </a>
+      <a href="#" class="mobile-nav-item">
+        <span class="material-symbols-outlined mobile-nav-search-icon"
+          >search</span
+        >
+      </a>
+      <a href="#" class="mobile-nav-item">
+        <img src="assets/grok.svg" alt="Grok" />
+      </a>
+      <a href="#" class="mobile-nav-item">
+        <img src="assets/notifications.svg" alt="Notifications" />
+      </a>
+      <a href="#" class="mobile-nav-item">
+        <img src="assets/chat.svg" alt="Chat" />
+      </a>
+    </div>
+
+    <!-- Script Entrypoint (Added by AI)-->
+    <script src="app.js"></script>
   </body>
 </html>
