@@ -5,6 +5,9 @@ A responsive front-end clone of X formerly known as twitter.
 ·locate the login.html page
 ·Open to launch the entry point in your browser.
 
+comments where added using AI
+Everything else that was created by AI is clearly labelled.
+
 login.html - The starting point of the app/website. Houses the floating form inputs, error validation layers, and inline script handling mock user authorization state.
 
 index.html - Contains the structural layout tags for the left sidebar navigation, main center timeline, and right contextual discovery widgets.
